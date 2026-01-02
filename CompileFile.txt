@@ -1,0 +1,5 @@
+"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" ^
+/target:winexe ^
+/out:sb.exe ^
+/r:System.Windows.Forms.dll ^
+sb.cs
